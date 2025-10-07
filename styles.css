@@ -1,0 +1,41 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1976D2;
+    color: #f0f0f0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+}
+
+.jogo-container {
+    width: 450px;
+    background-color: #0D47A1;
+    border: 5px solid #1976d2;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+button {
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+}
+
+#palpite {
+    padding: 10px 15px;
+    border: 2px solid #1976D2;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-family: 'DM Sans', sans-serif;
+}
